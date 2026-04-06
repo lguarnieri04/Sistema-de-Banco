@@ -1,0 +1,38 @@
+[
+    {
+        "nome": "Leonardo Teiga",
+        "agencia": "2311",
+        "numero_conta": "51107-7",
+        "senha": "2310",
+        "saldo": 1200.0,
+        "historico": [
+            "Transfer\u00eancia enviada: -R$300.0 para Ana Julia"
+        ]
+    },
+    {
+        "nome": "Ana Julia",
+        "agencia": "2710",
+        "numero_conta": "52301-8",
+        "senha": "2711",
+        "saldo": 1500.0,
+        "historico": [
+            "Transfer\u00eancia recebida: +R$300.0 de Leonardo Teiga"
+        ]
+    },
+    {
+        "nome": "Davi Arthur",
+        "agencia": "1290",
+        "numero_conta": "45521-4",
+        "senha": "2808",
+        "saldo": 1450.0,
+        "historico": []
+    },
+    {
+        "nome": "Andre Guerlando",
+        "agencia": "2301",
+        "numero_conta": "63123-1",
+        "senha": "3108",
+        "saldo": 900.0,
+        "historico": []
+    }
+]
